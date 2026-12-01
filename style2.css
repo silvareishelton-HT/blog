@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("fundo.jpg");
+    /*background-repeat: repeat;*/
+    /*background-repeat: repeat-x;*/
+    /*background-repeat: repeat-y;*/
+    background-size: 300px 200px;
+}
+
+/*body {
+    margin: 0;
+
+    background-image: 
+        url("fundo.jpg"),
+        url("fundo.jpg");
+
+    background-repeat: repeat-y, repeat-y;
+
+    background-position: left top, right top;
+
+    background-size: 294px auto, 294px auto;
+}*/
+

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seletores - Cores - Background">
+    <title>Seletores - Cores - Background</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!--    
+    BACKGROUND - são utilizadas para configurar o plano de fundo dos elementos HTML. 
+
+    SELETORES - são comandos do CSS utilizados para localizar elementos HTML e aplicar estilos a eles.
+    
+    Seletor		Símbolo		Exemplo		Utilização
+    Elemento	Nenhum		p		    Seleciona todas as tags do mesmo tipo
+    Classe		.		    .texto		Seleciona todos os elementos da mesma classe
+    ID		    #		    #titulo		Seleciona apenas um elemento
+    -->
+
+    <main>
+        <header>
+            <h1 class="titulo">Minha página</h1>
+        </header>
+
+        <div>
+            <article>
+                <p class="texto">Primeiro parágrafo.</p>
+            </article>
+
+            <article>
+                <p class="texto">Segundo parágrafo.</p>
+            </article>
+
+            <article>
+                <p>Terceiro parágrafo.</p>
+            </article>
+        </div>
+        
+        <h2>Outro título</h2>
+
+    </main>
+
+    <footer>
+        <a href="background_basico.html">Background Básico</a><br>
+        <a href="background1.html">Background 01</a><br>
+        <a href="background2.html">Background 02</a><br>
+        <a href="background3.html">Background 03</a>
+    </footer>
+    
+</body>
+</html>
+
+<!--
+CORES
+As cores no CSS são utilizadas para personalizar a aparência dos elementos de uma página. 
+Elas podem ser definidas por nomes, códigos hexadecimais, RGB ou RGBA. Cada método possui 
+características próprias, sendo o RGBA especialmente útil quando é necessário aplicar transparência 
+aos elementos.
+
+RGBA é semelhante ao RGB, porém possui um quarto valor.
+
+R → Red
+G → Green
+B → Blue
+A → Alpha (Transparência)
+
+Nome		    red			        Fácil de utilizar
+Hexadecimal	    #FF0000			    Muito utilizado em projetos
+RGB		        rgb(255,0,0)		Permite controlar a intensidade das cores
+RGBA		    rgba(255,0,0,0.5)	Permite controlar a transparência
+-->
+
+<!--
+BACKGROUND
+As propriedades de Background são utilizadas para configurar o plano de fundo dos elementos HTML. 
+Com elas é possível definir cores, imagens, posição, tamanho, repetição e comportamento durante 
+a rolagem da página, tornando o layout mais atrativo e organizado.
+
+background-color	    Define a cor de fundo
+background-image	    Define a imagem de fundo
+background-repeat	    Controla a repetição da imagem
+background-position	    Define a posição da imagem
+background-size		    Define o tamanho da imagem
+background-attachment	Controla a rolagem da imagem
+background		        Escreve várias propriedades em uma única linha
+-->
+
+<!--
+SELETORES
+Seletores são comandos do CSS utilizados para localizar elementos HTML e aplicar estilos a eles. 
+O seletor de elemento utiliza o nome da tag, o seletor de classe utiliza um ponto (.) 
+antes do nome da classe e o seletor de ID utiliza o símbolo (#) antes do nome do identificador.
+
+Todos os parágrafos devem ter o mesmo estilo	Elemento
+Vários elementos compartilharão o mesmo estilo	Classe
+Apenas um elemento terá um estilo exclusivo	ID
+
+Utilize seletores de elemento para estilos gerais.
+Utilize classes para estilos reutilizáveis.
+Utilize IDs apenas quando o elemento for único na página.
+Prefira classes em projetos grandes, pois são mais flexíveis e reutilizáveis.
+
+Seletor		Símbolo		Exemplo		Utilização
+Elemento	Nenhum		p		Seleciona todas as tags do mesmo tipo
+Classe		.		.texto		Seleciona todos os elementos da mesma classe
+ID		#		#titulo		Seleciona apenas um elemento
+-->

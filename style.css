@@ -1,0 +1,19 @@
+/* SELETOR DE ELEMENTO */
+p {
+    color: blue;
+}
+
+/* SELETOR DE CLASSE */
+.texto {
+    font-size: 24px;
+}
+
+.titulo {
+    color: red;
+}
+
+body{
+    background-image:url("fundo.jpg");
+    /*background-color:orange;*/
+
+}
